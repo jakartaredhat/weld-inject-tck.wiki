@@ -1,4 +1,4 @@
-# Compatibility Certification Information
+## Compatibility Certification Information
 
 - [*] Organization Name ("Organization") and, if applicable, URL+
   Red Hat, Inc., http://redhat.com
