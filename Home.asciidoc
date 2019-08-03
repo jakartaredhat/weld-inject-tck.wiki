@@ -1,2 +1,0 @@
-# Weld Jakarata Dependency Injection TCK Results
-* [X]
