@@ -1,18 +1,18 @@
 # TCK Results for the Jakarta Dependency Injection 1.0 Release
 
-- [*] Organization Name ("Organization") and, if applicable, URL
+- [*] Organization Name ("Organization") and, if applicable, URL+
   Red Hat, Inc., http://redhat.com
-- [*] Product Name, Version and download URL (if applicable)
+- [*] Product Name, Version and download URL (if applicable)+
 Weld 2.4.8.Final, https://weld.cdi-spec.org/download/
-- [*] Specification Name, Version and download URL
+- [*] Specification Name, Version and download URL+
  Jakarta Dependency Injection 1.0
-- [*] TCK Version, digital SHA-256l fingerprint and download URL
+- [*] TCK Version, digital SHA-256l fingerprint and download URL+
 http://download.eclipse.org/ee4j/cdi/jakarta.inject-tck-1.0-bin.zip, b679bac9b1057df894753892a880ba6ade530607dd811157106ed767aa26481f
-- [*] Public URL of TCK Results Summary
+- [*] Public URL of TCK Results Summary+
 https://github.com/jakartaredhat/weld-inject-tck/wiki
-- [*] Java runtime used to run the implementation
+- [*] Java runtime used to run the implementation+
 OpenJDK Runtime Environment (AdoptOpenJDK)(build 1.8.0_212-b03)
-- [*] Summary of the information for the certification environment, operating system, cloud,
+- [*] Summary of the information for the certification environment, operating system, cloud,+
 iMacPro, OSX 10.14.4
 - [*] By checking this box I acknowledge that I accept the terms of the [EFTL](https://www.eclipse.org/legal/tck.php).
 - [*] By checking this box I attest that all TCK requirements have been met, including any compatibility rules.
