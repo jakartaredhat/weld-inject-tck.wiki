@@ -3,7 +3,7 @@
 - [*] Organization Name ("Organization") and, if applicable, URL+
   Red Hat, Inc., http://redhat.com
 - [*] Product Name, Version and download URL (if applicable)+
-Weld 2.4.8.Final, https://weld.cdi-spec.org/download/
+Weld 2.4.8.Final, and Weld 3.1.1.Final https://weld.cdi-spec.org/download/
 - [*] Specification Name, Version and download URL+
  Jakarta Dependency Injection 1.0
 - [*] TCK Version, digital SHA-256l fingerprint and download URL+
