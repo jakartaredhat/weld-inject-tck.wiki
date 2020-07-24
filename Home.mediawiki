@@ -1,2 +1,3 @@
 = Weld Jakarata Dependency Injection TCK Results =
+* [[Jakarta Dependency Injection 2.0 TCK Results|Jakarta Dependency Injection 2.0 TCK Results]]
 * [[Jakarta Dependency Injection 1.0 TCK Results|Jakarta Dependency Injection 1.0 TCK Results]]
